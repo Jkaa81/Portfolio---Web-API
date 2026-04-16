@@ -1,0 +1,6 @@
+@BookAPI_repetition_HostAddress = http://localhost:5226
+
+GET {{BookAPI_repetition_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
